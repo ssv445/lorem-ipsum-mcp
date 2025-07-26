@@ -1,6 +1,10 @@
 # lorem-ipsum-mcp
 An lorem ipsum MCP server
 
+<a href="https://glama.ai/mcp/servers/@ssv445/lorem-ipsum-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ssv445/lorem-ipsum-mcp/badge" alt="Lorem Ipsum Server MCP server" />
+</a>
+
 ## Installation
 
 Install the package globally with npm:
